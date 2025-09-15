@@ -1,4 +1,4 @@
-<script>
+
 // ✅ Names list
 const amit66 = [
   "Neha Rani",
@@ -39,9 +39,9 @@ document.getElementById("gopal45").addEventListener("click", function(e){
   const randomLink = vikas32[Math.floor(Math.random() * vikas32.length)];
   window.location.href = randomLink;
 });
-</script>
 
-<script>
+
+
 // ✅ Redirect URLs list
 const urls = [
   "https://a.com",
@@ -58,9 +58,9 @@ document.getElementById("random-btn").addEventListener("click", function(e){
   const randomLink = urls[Math.floor(Math.random() * urls.length)];
   window.location.href = randomLink;
 });
-</script>
 
-<script>
+
+
 // ✅ Names
 const names = [
   "Neha Rani",
@@ -126,4 +126,4 @@ setRandomProfile();
 
 // Auto change every 10s
 setInterval(setRandomProfile, 10000);
-</script>
+
