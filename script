@@ -1,0 +1,129 @@
+<script>
+// ✅ Names list
+const amit66 = [
+  "Neha Rani",
+  "Swati Bhabhi",
+  "Pooja ji",
+  "Anjali",
+  "Riya Patel",
+  "Simran"
+];
+
+// ✅ Redirect URLs list
+const vikas32 = [
+  "https://a.com",
+  "https://s.com",
+  "https://d.com",
+  "https://f.com",
+  "https://g.com",
+  "https://h.com"
+];
+
+const preeti55 = document.getElementById("sumit77");
+
+// Function: change name randomly
+function kavita21(){
+  const randomName = amit66[Math.floor(Math.random() * amit66.length)];
+  preeti55.textContent = "Call " + randomName;
+}
+
+// First call
+kavita21();
+
+// Every 10 sec change
+setInterval(kavita21, 10000);
+
+// Redirect on click
+document.getElementById("gopal45").addEventListener("click", function(e){
+  e.preventDefault();
+  const randomLink = vikas32[Math.floor(Math.random() * vikas32.length)];
+  window.location.href = randomLink;
+});
+</script>
+
+<script>
+// ✅ Redirect URLs list
+const urls = [
+  "https://a.com",
+  "https://s.com",
+  "https://d.com",
+  "https://f.com",
+  "https://g.com",
+  "https://h.com"
+];
+
+document.getElementById("random-btn").addEventListener("click", function(e){
+  e.preventDefault();
+  // random URL pick
+  const randomLink = urls[Math.floor(Math.random() * urls.length)];
+  window.location.href = randomLink;
+});
+</script>
+
+<script>
+// ✅ Names
+const names = [
+  "Neha Rani",
+  "Swati Bhabhi",
+  "Pooja ji",
+  "Anjali Sharma",
+  "Riya Patel"
+];
+
+// ✅ Photos
+const images = [
+  "https://i.postimg.cc/mknNpBtc/photo-2025-09-15-09-44-31.jpg",
+  "https://i.postimg.cc/nzhGyDfm/41a20dabc1c45dc2021c4d18c1b2254b.jpg",
+  "https://i.postimg.cc/BZ7gncMq/photo-2025-09-15-09-44-29.jpg",
+  "https://i.postimg.cc/8PFbJJ0L/photo-2025-09-15-09-44-27.jpg",
+  "https://onlinechat.live/wp-content/uploads/2025/08/dde3064880adfb3b1d92ce8041acafae.jpg",
+  "https://onlinechat.live/wp-content/uploads/2025/08/8d008b1c8951b2da29188d5a9ba222b8.jpg",
+  "https://i.postimg.cc/8z8q93hL/daa4cd9f0cefc04b7dea0dfc29b1f378.jpg"
+];
+
+// ✅ Redirect URLs
+const links = [
+  "https://a.com",
+  "https://s.com",
+  "https://d.com",
+  "https://f.com",
+  "https://g.com",
+  "https://h.com"
+];
+
+const profileImg = document.getElementById("profile-img");
+const profileName = document.getElementById("profile-name");
+const countdownText = document.getElementById("countdown-text");
+
+// Random profile set
+function setRandomProfile() {
+  const randomName = names[Math.floor(Math.random() * names.length)];
+  const randomImg = images[Math.floor(Math.random() * images.length)];
+  profileName.textContent = randomName;
+  profileImg.src = randomImg;
+}
+
+// Countdown + redirect
+function startCountdown() {
+  setRandomProfile();
+  let seconds = 10;
+  countdownText.innerHTML = "Redirecting in " + seconds + "s...";
+  const randomLink = links[Math.floor(Math.random() * links.length)];
+  const timer = setInterval(() => {
+    seconds--;
+    if (seconds > 0) {
+      countdownText.innerHTML = "Redirecting in " + seconds + "s...";
+    } else {
+      clearInterval(timer);
+      countdownText.innerHTML = "Redirecting now...";
+      window.location.href = randomLink;
+    }
+  }, 1000);
+}
+
+// Initial random profile
+setRandomProfile();
+
+// Auto change every 10s
+setInterval(setRandomProfile, 10000);
+</script>
